@@ -4,12 +4,12 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Projects | Fabrico Welding &amp; Engineering</title>
-<meta name="description" content="See our container conversions, steel frames and the Fabrico workshop in Swadlincote." />
+<meta name="description" content="See our Swadlincote workshop, structural beams and fabricated steel frames." />
 <meta name="theme-color" content="#15171a" />
 <link rel="icon" href="assets/spark.svg" type="image/svg+xml" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Projects | Fabrico Welding &amp; Engineering" />
-<meta property="og:description" content="See our container conversions, steel frames and the Fabrico workshop in Swadlincote." />
+<meta property="og:description" content="See our Swadlincote workshop, structural beams and fabricated steel frames." />
 <meta property="og:image" content="https://fabricoweldingengineering.com/assets/photos/workshop.jpg" />
 <meta property="og:url" content="https://fabricoweldingengineering.com/Projects.html" />
 <link rel="canonical" href="https://fabricoweldingengineering.com/Projects.html" />
@@ -424,32 +424,13 @@
 </div>
 
 <!-- ============ HERO ============ -->
-<main><section class="sec feature" id="work">
-  <div class="wrap">
-    <div class="feature-grid">
-      <div class="feature-media reveal"><img id="conversion-photo" src="container-side.jpg" alt="Grey steel container with an open side and exposed steel uprights" fetchpriority="high"></div>
-      <div class="reveal" data-d="1">
-        <span class="eyebrow">Projects</span><h1>Container conversions</h1><p class="lead">We cut and frame openings for doors, access panels and equipment.</p><div class="conversion-views" role="group" aria-label="Container views"><button type="button" class="view-button" aria-pressed="true" data-alt="Grey steel container with an open side and exposed steel uprights" aria-controls="conversion-photo"><img src="container-side.jpg" alt="">Open side</button><button type="button" class="view-button" aria-pressed="false" data-alt="Container double doors and locking bars" aria-controls="conversion-photo"><img src="container-doors.jpg" alt="">Doors</button><button type="button" class="view-button" aria-pressed="false" data-alt="Corrugated end panel and side frame" aria-controls="conversion-photo"><img src="container-end.jpg" alt="">End panel</button></div>
-        <div style="margin-top:1.8rem"><a class="arrow-link" href="Quote.html">Request a quote
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-      </div>
-    </div>
-  </div>
-</section><script>
-const heroPhoto=document.getElementById('conversion-photo');
-const options=document.querySelectorAll('.view-button');
-for(const option of options)option.addEventListener('click',()=>{
- heroPhoto.src=option.querySelector('img').src;
- heroPhoto.alt=option.dataset.alt;
- for(const other of options)other.setAttribute('aria-pressed',String(other===option));
-});
-</script><section class="sec" id="workshop">
+<main><section class="sec" id="workshop">
   <div class="wrap">
     <div class="sec-head reveal">
-      <h2>Inside our workshop</h2>
+      <span class="eyebrow">Projects</span><h1 id="work">Inside our workshop</h1>
     </div>
     <div class="shop-grid">
-      <figure class="feat reveal"><img src="swadlincote-workshop.webp" alt="Wide view of the Fabrico steel fabrication workshop in Swadlincote, with overhead gantries, welding bays and press brake" loading="lazy" /><figcaption>Swadlincote workshop</figcaption></figure>
+      <figure class="feat reveal"><img src="swadlincote-workshop.webp?v=2" alt="Wide view of the Fabrico steel fabrication workshop in Swadlincote, with overhead gantries, welding bays and press brake" fetchpriority="high" /><figcaption>Swadlincote workshop</figcaption></figure>
       <figure class="reveal"><img src="assets/photos/steel-beams.jpg" alt="Red-oxide primed structural steel beams laid out on the workshop floor" loading="lazy" /><figcaption>Primed structural beams</figcaption></figure>
       <figure class="reveal" data-d="1"><img src="assets/photos/steel-frame.jpg" alt="A welded steel frame fabricated at Fabrico" loading="lazy" /><figcaption>Welded steel frame</figcaption></figure>
       <figure class="reveal" data-d="2"><img src="assets/photos/steel-bundle.jpg" alt="Fabricated steel sections wrapped and palletised, ready for delivery" loading="lazy" /><figcaption>Steelwork ready for delivery</figcaption></figure>
