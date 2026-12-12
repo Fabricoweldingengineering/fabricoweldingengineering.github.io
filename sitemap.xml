@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://fabricoweldingengineering.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://fabricoweldingengineering.com/</loc></url>
+  <url><loc>https://fabricoweldingengineering.com/Projects.html</loc></url>
+  <url><loc>https://fabricoweldingengineering.com/Services.html</loc></url>
+  <url><loc>https://fabricoweldingengineering.com/About.html</loc></url>
+  <url><loc>https://fabricoweldingengineering.com/Quality.html</loc></url>
+  <url><loc>https://fabricoweldingengineering.com/Quote.html</loc></url>
 </urlset>
