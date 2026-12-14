@@ -400,7 +400,7 @@
   @media (max-width:760px){.shop-grid{grid-template-columns:repeat(2,1fr)}.shop-grid figure.feat{aspect-ratio:16/9}}
   @media (max-width:460px){.shop-grid{grid-template-columns:1fr}}
 </style>
-<link rel="stylesheet" href="fabrico.css"><script>
+<link rel="stylesheet" href="fabrico.css?v=20261214"><script>
 (function(){
  var pages={services:'Services.html',capabilities:'Services.html#capabilities',work:'Projects.html',workshop:'Projects.html#workshop',process:'Services.html',sectors:'Services.html',about:'About.html',team:'About.html',quality:'Quality.html',contact:'Quote.html',quoteForm:'Quote.html#quoteForm',formStatus:'Quote.html#formStatus'};
  var id=location.hash.slice(1);
@@ -411,6 +411,7 @@
 <body class="B unit">
 
 <!-- ============ NAV ============ -->
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="nav" id="nav">
   <div class="nav-inner">
     <a class="brand" href="index.html" aria-label="Fabrico Welding and Engineering — home">
@@ -423,7 +424,7 @@
       <a class="nav-phone" href="tel:01530264554"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>01530 264554</a>
       <a class="btn" href="Quote.html">Request a quote</a>
     </div>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <button class="burger" id="burger" aria-controls="mobileMenu" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -438,9 +439,12 @@
 </div>
 
 <!-- ============ HERO ============ -->
-<main><section class="hero" id="top"><div class="hero-grid-bg"></div>
- <div class="hero-steel-cut"><span class="photo-credit">Workshop visualisation</span><img class="cut-photo" src="ee-enclosures-yellow-crane.webp" alt="Workshop visualisation using two copies of one photographed grey EE enclosure"></div>
- <div class="wrap"><div class="hero-content"><span class="hero-eyebrow"><img src="assets/spark.svg" alt="">Swadlincote &nbsp; / &nbsp; East Midlands</span><h1>Certified steel <br>fabrication</h1><p class="sub">Steel frames, enclosures and welded assemblies.</p><div class="hero-actions"><a class="btn lg" href="Quote.html">Request a quote &nbsp; →</a><a class="scope" href="Projects.html">View our work &nbsp; ↗</a></div><div class="plate credentials"><a class="verify sccs" href="https://construction-certification.com/certification-check/" target="_blank" rel="noopener" title="Search SCCS for Fabrico Welding &amp; Engineering Ltd"><img class="mark" src="sccs-en-1090.png" alt="SCCS BS EN 1090 certification mark"><span><b>EN 1090 <em>EXC 2</em></b><span>SCCS No. 2273-CPR-4606</span><u>Verify with SCCS ↗</u></span></a><a class="verify citation " href="https://www.qmsuk.com/verification" target="_blank" rel="noopener" title="Enter certificate number 470792024 on Citation’s verification page"><img class="cite-logo" src="citation-iso-9001.png" alt="Citation ISO Certification" width="371" height="175"><span><b>ISO 9001:2015</b><span>Citation No. 470792024</span><u>Verify with Citation ↗</u></span></a></div></div></div></section><div class="pathways"><div class="wrap"><a href="Services.html"><strong>Services ↗</strong></a><a href="Projects.html"><strong>Projects ↗</strong></a><a href="Quality.html"><strong>Quality &amp; certification ↗</strong></a></div></div></main><footer class="ft">
+<main id="main-content" tabindex="-1"><section class="hero" id="top"><div class="hero-grid-bg"></div>
+ <div class="hero-steel-cut"><span class="photo-credit">Workshop visualisation</span><img class="cut-photo" src="ee-enclosures-yellow-crane.webp"
+      srcset="ee-enclosures-yellow-crane-800.webp 800w, ee-enclosures-yellow-crane-1600.webp 1600w, ee-enclosures-yellow-crane.webp 2896w"
+      sizes="100vw" width="2896" height="2172" fetchpriority="high"
+      alt="Workshop visualisation showing two copies of the same louvred steel enclosure"></div>
+ <div class="wrap"><div class="hero-content"><span class="hero-eyebrow"><img src="assets/spark.svg" alt="">Swadlincote &nbsp; / &nbsp; East Midlands</span><h1>Certified steel <br>fabrication</h1><p class="sub">Steel frames, enclosures and welded assemblies. A Chartered Engineer leads our design work.</p><div class="hero-actions"><a class="btn lg" href="Quote.html">Request a quote &nbsp; →</a><a class="scope" href="Projects.html">View our work &nbsp; ↗</a></div><div class="plate credentials"><a class="verify sccs" href="https://construction-certification.com/certification-check/" target="_blank" rel="noopener" title="Search SCCS for Fabrico Welding &amp; Engineering Ltd"><img class="mark" src="sccs-en-1090.png" alt="SCCS BS EN 1090 certification mark"><span><b>EN 1090 <em>EXC 2</em></b><span>SCCS No. 2273-CPR-4606</span><u>Verify with SCCS ↗</u></span></a><a class="verify citation " href="https://www.qmsuk.com/verification" target="_blank" rel="noopener" title="Enter certificate number 470792024 on Citation’s verification page"><img class="cite-logo" src="citation-iso-9001.png" alt="Citation ISO Certification" width="371" height="175"><span><b>ISO 9001:2015</b><span>Citation No. 470792024</span><u>Verify with Citation ↗</u></span></a></div></div></div></section><div class="pathways"><div class="wrap"><a href="Services.html"><strong>Services ↗</strong></a><a href="Projects.html"><strong>Projects ↗</strong></a><a href="Quality.html"><strong>Quality &amp; certification ↗</strong></a></div></div></main><footer class="ft">
   <div class="wrap">
     <div class="ft-top">
       <div class="ft-brand">
@@ -471,8 +475,14 @@
         <p>Unit 15, Elms Business Park,<br>Atherstone Road,<br>Swadlincote DE12 7AP</p>
       </div>
     </div>
-    <div class="certfoot credentials"><a class="verify bottom" href="https://construction-certification.com/certification-check/" target="_blank" rel="noopener" title="Search SCCS for Fabrico Welding &amp; Engineering Ltd"><img class="mark" src="sccs-en-1090.png" alt="SCCS BS EN 1090 certification mark"><span><b>EN 1090 <em>EXC 2</em></b><span>SCCS No. 2273-CPR-4606</span><u>Verify with SCCS ↗</u></span></a><a class="verify citation bottom" href="https://www.qmsuk.com/verification" target="_blank" rel="noopener" title="Enter certificate number 470792024 on Citation’s verification page"><img class="cite-logo" src="citation-iso-9001.png" alt="Citation ISO Certification" width="371" height="175"><span><b>ISO 9001:2015</b><span>Citation No. 470792024</span><u>Verify with Citation ↗</u></span></a></div><div class="ft-bottom">
+    <div class="certfoot credentials"><a class="verify bottom" href="https://construction-certification.com/certification-check/" target="_blank" rel="noopener" title="Search SCCS for Fabrico Welding &amp; Engineering Ltd"><img class="mark" src="sccs-en-1090.png" alt="SCCS BS EN 1090 certification mark"><span><b>EN 1090 <em>EXC 2</em></b><span>SCCS No. 2273-CPR-4606</span><u>Verify with SCCS ↗</u></span></a><a class="verify citation bottom" href="https://www.qmsuk.com/verification" target="_blank" rel="noopener" title="Enter certificate number 470792024 on Citation’s verification page"><img class="cite-logo" src="citation-iso-9001.png" alt="Citation ISO Certification" width="371" height="175"><span><b>ISO 9001:2015</b><span>Citation No. 470792024</span><u>Verify with Citation ↗</u></span></a></div>
+    <div class="company-details">
+      <p>Fabrico Welding &amp; Engineering Limited <span>Registered in England and Wales, company No. 12803945</span></p>
+      <p>Registered office: Unit 15 Elms Business Park, Atherstone Road, Appleby Magna, Swadlincote, DE12 7AP</p>
+    </div>
+    <div class="ft-bottom">
       <span>© <span id="year">2026</span> Fabrico Welding &amp; Engineering Ltd. All rights reserved.</span>
+      <a href="Privacy.html">Privacy notice</a>
       <span>Mon–Thu 8am–5pm · Fri 8am–12pm</span>
     </div>
   </div>
@@ -495,6 +505,9 @@
     menu.classList.toggle('open', willOpen);
     burger.classList.toggle('open', willOpen);
     burger.setAttribute('aria-expanded', willOpen);
+    burger.setAttribute('aria-label', willOpen ? 'Close menu' : 'Open menu');
+    document.querySelector('main').inert = willOpen;
+    document.querySelector('footer').inert = willOpen;
     document.body.style.overflow = willOpen ? 'hidden' : '';
   }
   burger.addEventListener('click', function(){ toggleMenu(); });
@@ -515,8 +528,9 @@
   try { document.getElementById('year').textContent = new Date().getFullYear(); } catch(e){}
 
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open')){toggleMenu(false);burger.focus()}});
-  burger.setAttribute('aria-controls','mobileMenu');
-  burger.addEventListener('click',function(){burger.setAttribute('aria-label', menu.classList.contains('open')?'Close menu':'Open menu')});
+  window.matchMedia('(min-width: 961px)').addEventListener('change', function(e){
+    if(e.matches && menu.classList.contains('open')) toggleMenu(false);
+  });
 })();
 </script><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3f204f22c94f4d96bd1b944a229c4dad"}'></script>
 </body></html>

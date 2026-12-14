@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Services | Fabrico Welding &amp; Engineering</title>
-<meta name="description" content="Structural steelwork, welding, design, site installation and bespoke enclosures from Fabrico in Swadlincote." />
+<title>Steel fabrication, welding &amp; design | Fabrico, Swadlincote</title>
+<meta name="description" content="Explore structural steelwork, custom enclosures, welding, installation and finishing. See how our engineers use 3D modelling and simulation." />
 <meta name="theme-color" content="#15171a" />
 <link rel="icon" href="assets/spark.svg" type="image/svg+xml" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Services | Fabrico Welding &amp; Engineering" />
-<meta property="og:description" content="Structural steelwork, welding, design, site installation and bespoke enclosures from Fabrico in Swadlincote." />
+<meta property="og:title" content="Steel fabrication, welding &amp; design | Fabrico, Swadlincote" />
+<meta property="og:description" content="Explore structural steelwork, custom enclosures, welding, installation and finishing. See how our engineers use 3D modelling and simulation." />
 <meta property="og:image" content="https://fabricoweldingengineering.com/fabrico-workshop-en1090-iso9001.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
@@ -400,7 +400,7 @@
   @media (max-width:760px){.shop-grid{grid-template-columns:repeat(2,1fr)}.shop-grid figure.feat{aspect-ratio:16/9}}
   @media (max-width:460px){.shop-grid{grid-template-columns:1fr}}
 </style>
-<link rel="stylesheet" href="fabrico.css">
+<link rel="stylesheet" href="fabrico.css?v=20261214">
 <style>
 #design{scroll-margin-top:108px;margin-top:clamp(28px,4vw,56px)}
 .lift-panel{display:grid;grid-template-columns:44% 1fr;gap:4%;align-items:center;border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 79% 62%,#283440,transparent 56%),#171a1e;padding:clamp(28px,4.4vw,64px);color:white}
@@ -424,6 +424,7 @@
 <body class="Services">
 
 <!-- ============ NAV ============ -->
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="nav" id="nav">
   <div class="nav-inner">
     <a class="brand" href="index.html" aria-label="Fabrico Welding and Engineering — home">
@@ -436,7 +437,7 @@
       <a class="nav-phone" href="tel:01530264554"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>01530 264554</a>
       <a class="btn" href="Quote.html">Request a quote</a>
     </div>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <button class="burger" id="burger" aria-controls="mobileMenu" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -451,7 +452,7 @@
 </div>
 
 <!-- ============ HERO ============ -->
-<main><section class="sec" id="services">
+<main id="main-content" tabindex="-1"><section class="sec" id="services">
   <div class="wrap">
     <div class="sec-head reveal">
       
@@ -468,7 +469,8 @@
       </article>
       <article id="design-card" class="card reveal" data-d="2">
         <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6"/><path d="m7 21 5-13 5 13"/><path d="M5 21h14"/><circle cx="12" cy="4" r="2"/></svg></div>
-        <h2>Design &amp; engineering</h2><p>3D design, simulation and safe working load certificates.</p><a class="arrow-link" style="margin-top:12px" href="#design">Explore our design services ↓</a>
+        <h2>Design &amp; engineering</h2><p>3D design, simulation and safe working load certificates.</p>
+        <a class="arrow-link" href="#design">Design &amp; simulation ↓</a>
       </article>
       <article id="installation" class="card reveal">
         <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/><path d="m2 8 10-6 10 6"/></svg></div>
@@ -477,6 +479,7 @@
       <article id="containers" class="card reveal" data-d="1">
         <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="1"/><path d="M2 11h20M6 7v10M10 7v10M14 7v10M18 7v10"/></svg></div>
         <h2>Containers &amp; enclosures</h2><p>Custom steel enclosures and shipping container conversions.</p>
+        <a class="arrow-link" href="Projects.html">See the enclosure ↗</a>
       </article>
       <article id="finishing" class="card reveal" data-d="2">
         <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s5 3 5 8a5 5 0 0 1-10 0c0-2 1-3 1-3"/><path d="M9 17v3a3 3 0 0 0 6 0v-3"/></svg></div>
@@ -527,7 +530,7 @@
           <h2>What we make</h2>
         </div>
         <div class="cap-list reveal"><div class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9 9l-7 .5 5.5 4.5L5.5 21 12 17l6.5 4-2-7L22 9.5 15 9z"/></svg><b>Lifting and spreader beams</b></div><div class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9 9l-7 .5 5.5 4.5L5.5 21 12 17l6.5 4-2-7L22 9.5 15 9z"/></svg><b>Access covers and gratings</b></div><div class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9 9l-7 .5 5.5 4.5L5.5 21 12 17l6.5 4-2-7L22 9.5 15 9z"/></svg><b>Precast moulds and trimmer angles</b></div><div class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9 9l-7 .5 5.5 4.5L5.5 21 12 17l6.5 4-2-7L22 9.5 15 9z"/></svg><b>Machine guards and jigs</b></div><div class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9 9l-7 .5 5.5 4.5L5.5 21 12 17l6.5 4-2-7L22 9.5 15 9z"/></svg><b>Skips, hoppers and tanks</b></div><div class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9 9l-7 .5 5.5 4.5L5.5 21 12 17l6.5 4-2-7L22 9.5 15 9z"/></svg><b>Solar carports</b></div></div><a class="arrow-link simple-cta" href="Projects.html">See our projects ↗</a></div>
-      <figure class="cap-art" style="margin:0"><a href="press-brake.webp" aria-label="Open the full-size press brake photograph"><img src="press-brake.webp" style="width:100%;height:auto;display:block;border-bottom:4px solid var(--gold)" alt="Visualisation of the red press brake with two primary steel frames at the back of the workshop"></a><figcaption style="font-weight:700;margin-top:14px">Press brake and primary frames<br><small style="font-weight:400;color:#bac4cd">Workshop visualisation</small></figcaption></figure>
+      <figure class="cap-art" style="margin:0"><a href="press-brake.webp" aria-label="Open the full-size press brake photograph"><img src="press-brake.webp" srcset="press-brake-800.webp 800w, press-brake.webp 2048w" sizes="(max-width: 880px) 95vw, 570px" width="2048" height="1152" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:4px solid var(--gold)" alt="Visualisation of the red press brake with two primary steel frames at the back of the workshop"></a><figcaption style="font-weight:700;margin-top:14px">Press brake and primary frames<br><small style="font-weight:400;color:#bac4cd">Workshop visualisation</small></figcaption></figure>
     </div>
   </div>
 </section></main><footer class="ft">
@@ -561,8 +564,14 @@
         <p>Unit 15, Elms Business Park,<br>Atherstone Road,<br>Swadlincote DE12 7AP</p>
       </div>
     </div>
-    <div class="certfoot credentials"><a class="verify bottom" href="https://construction-certification.com/certification-check/" target="_blank" rel="noopener" title="Search SCCS for Fabrico Welding &amp; Engineering Ltd"><img class="mark" src="sccs-en-1090.png" alt="SCCS BS EN 1090 certification mark"><span><b>EN 1090 <em>EXC 2</em></b><span>SCCS No. 2273-CPR-4606</span><u>Verify with SCCS ↗</u></span></a><a class="verify citation bottom" href="https://www.qmsuk.com/verification" target="_blank" rel="noopener" title="Enter certificate number 470792024 on Citation’s verification page"><img class="cite-logo" src="citation-iso-9001.png" alt="Citation ISO Certification" width="371" height="175"><span><b>ISO 9001:2015</b><span>Citation No. 470792024</span><u>Verify with Citation ↗</u></span></a></div><div class="ft-bottom">
+    <div class="certfoot credentials"><a class="verify bottom" href="https://construction-certification.com/certification-check/" target="_blank" rel="noopener" title="Search SCCS for Fabrico Welding &amp; Engineering Ltd"><img class="mark" src="sccs-en-1090.png" alt="SCCS BS EN 1090 certification mark"><span><b>EN 1090 <em>EXC 2</em></b><span>SCCS No. 2273-CPR-4606</span><u>Verify with SCCS ↗</u></span></a><a class="verify citation bottom" href="https://www.qmsuk.com/verification" target="_blank" rel="noopener" title="Enter certificate number 470792024 on Citation’s verification page"><img class="cite-logo" src="citation-iso-9001.png" alt="Citation ISO Certification" width="371" height="175"><span><b>ISO 9001:2015</b><span>Citation No. 470792024</span><u>Verify with Citation ↗</u></span></a></div>
+    <div class="company-details">
+      <p>Fabrico Welding &amp; Engineering Limited <span>Registered in England and Wales, company No. 12803945</span></p>
+      <p>Registered office: Unit 15 Elms Business Park, Atherstone Road, Appleby Magna, Swadlincote, DE12 7AP</p>
+    </div>
+    <div class="ft-bottom">
       <span>© <span id="year">2026</span> Fabrico Welding &amp; Engineering Ltd. All rights reserved.</span>
+      <a href="Privacy.html">Privacy notice</a>
       <span>Mon–Thu 8am–5pm · Fri 8am–12pm</span>
     </div>
   </div>
@@ -585,6 +594,9 @@
     menu.classList.toggle('open', willOpen);
     burger.classList.toggle('open', willOpen);
     burger.setAttribute('aria-expanded', willOpen);
+    burger.setAttribute('aria-label', willOpen ? 'Close menu' : 'Open menu');
+    document.querySelector('main').inert = willOpen;
+    document.querySelector('footer').inert = willOpen;
     document.body.style.overflow = willOpen ? 'hidden' : '';
   }
   burger.addEventListener('click', function(){ toggleMenu(); });
@@ -605,8 +617,9 @@
   try { document.getElementById('year').textContent = new Date().getFullYear(); } catch(e){}
 
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open')){toggleMenu(false);burger.focus()}});
-  burger.setAttribute('aria-controls','mobileMenu');
-  burger.addEventListener('click',function(){burger.setAttribute('aria-label', menu.classList.contains('open')?'Close menu':'Open menu')});
+  window.matchMedia('(min-width: 961px)').addEventListener('change', function(e){
+    if(e.matches && menu.classList.contains('open')) toggleMenu(false);
+  });
 })();
 </script><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3f204f22c94f4d96bd1b944a229c4dad"}'></script>
 </body></html>
